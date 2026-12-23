@@ -1,6 +1,6 @@
 apiVersion: v2
 name: service-edge
-description: Ferentin Service Edge - Combined edge-agent and edge-runtime for LLM gateway
+description: Ferentin Service Edge - LLM and MCP gateway for your own infrastructure, in one container
 type: application
 version: 0.1.0
 appVersion: "0.5.7"
