@@ -211,7 +211,7 @@ For multi-instance deployments behind a load balancer (Nginx, HAProxy, Caddy, En
 |---|---|---|---|
 | `/opt/ferentin/certs` | mTLS certs + encrypted private keys | Persistent | **Required** — losing this means re-enrollment |
 | `/opt/ferentin/policy` | Policy bundle cache | Persistent | Recommended (recoverable on cold start, but adds latency) |
-| `/opt/ferentin/logs` | Audit log buffer (gRPC export source) | tmpfs OK | Ephemeral |
+| `/opt/ferentin/logs` | Edge version file, used to detect upgrades | tmpfs OK | Ephemeral |
 | `/opt/ferentin/data` | Runtime state | tmpfs OK | Ephemeral |
 | `/opt/ferentin/tmp` | Working scratch space | tmpfs OK | Ephemeral |
 
